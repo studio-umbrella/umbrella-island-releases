@@ -1,3 +1,11 @@
+<!-- umbrella-apple-hero -->
+<div align="center">
+  <img src="./.github/assets/hero.svg" alt="umbrella-island-releases" width="100%" />
+</div>
+
+<br />
+<!-- /umbrella-apple-hero -->
+
 # ☂ Umbrella Island
 
 Нативный десктопный компаньон в формате **Dynamic Island** для Windows 10/11 в экосистеме продуктов **Studio Umbrella** (`Tauri v2` + `Rust` + `React` + `Framer Motion`).
@@ -27,4 +35,7 @@
 В приложение жёстко вшит официальный канал релизов `studio-umbrella/umbrella-island-releases` (ветка `release`). При выходе новой версии в ветке `release` GitHub Actions автоматически собирает `Umbrella-Island-Portable.exe`, а запущенные копии предлагают обновиться в один клик во вкладке **«ПК»**.
 
 ---
-<sub>© Studio Umbrella</sub>
+
+<div align="center">
+  <sub><b>☂ STUDIO UMBRELLA</b> &nbsp;·&nbsp; DESIGNED FOR CLARITY. ENGINEERED TO ENDURE.</sub>
+</div>
