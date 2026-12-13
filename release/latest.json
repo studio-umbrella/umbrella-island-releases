@@ -1,6 +1,6 @@
 {
-  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v2.0.1/Umbrella-Island-Portable.exe",
-  "version": "2.0.1",
-  "notes": "Umbrella Island v2.0.1 — автосборка ветки release (38bf1098c9096378c58a85068997577729698922)",
-  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v2.0.1"
+  "version": "2.0.2",
+  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v2.0.2/Umbrella-Island-Portable.exe",
+  "notes": "☂ Umbrella Island v2.0.2 — Перетаскивание островка мышью и перемещение между дисплеями (Alt+Shift+M)",
+  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v2.0.2"
 }

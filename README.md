@@ -1,6 +1,6 @@
 <!-- umbrella-apple-hero -->
 <div align="center">
-  <img src="./.github/assets/hero.svg" alt="umbrella-island-releases" width="100%" />
+  <img src="./.github/assets/hero.svg" alt="umbrella-island" width="100%" />
 </div>
 
 <br />
@@ -13,9 +13,10 @@
 | | |
 |---|---|
 | **Зона** | Лаборатория |
-| **Статус** | 🟢 Релиз `v2.0.1` (официальное публичное зеркало сборок) |
-| **Скачать** | [Umbrella-Island-Portable.exe](https://github.com/studio-umbrella/umbrella-island-releases/releases/latest) |
-| **Платформа** | Windows 10 / 11 (x64, единый портативный `.exe` без установки) |
+| **Статус** | 🟢 Релиз `v2.0.2` |
+| **Релизы** | [github.com/studio-umbrella/umbrella-island-releases](https://github.com/studio-umbrella/umbrella-island-releases/releases/latest) |
+| **Стек** | Tauri v2 · Rust (Win32 / GSMTC / CoreAudio / WASAPI) · React 19 + TypeScript · Framer Motion |
+| **Обновления** | встроенный 1-click апдейтер через публичное зеркало `umbrella-island-releases` (`release`) |
 
 ## Возможности
 
@@ -23,7 +24,7 @@
 - **ИИ-Хаб (Multi-Chat AI):** вкладки с несколькими чатами, прокрутка ленты диалогов, выделение и копирование кода/ответов в один клик, поддержка `Claude`, `DeepSeek`, `Gemini`, `ChatGPT`, `Ollama` и локальных агентов.
 - **Вкладка «Контроль» (Дзен и фокус):** круглосуточное нативное спокойное радио 24/7 через прямой системный декодер `WASAPI` (`Lo-Fi`, `Jazz`, `Synth`, `Дзен`) + микшер аутентичных звуков природы (`Дождь`, `Гроза`, `Костёр`, `Ручей`, `Лес`, `Ночь`, `Океан`) с перцептивной логарифмической громкостью.
 - **Полка файлов (Drop Shelf) и Буфер обмена:** временная полка drag-and-drop в верхней части экрана, быстрые скриншоты (`Alt+Shift+P`) и умный журнал буфера обмена с пинами и точечным удалением.
-- **Системный центр и игры:** автоскрытие в полноэкранных играх, ручное скрытие (`Alt+H`), живая 60 FPS экранная пипетка HEX-цветов (`Alt+Shift+C`), режим «Не спать» (`Caffeine`) и встроенное автообновление в 1 клик по ветке `release` репозитория `studio-umbrella/umbrella-island-releases`.
+- **Системный центр, мультимонитор и игры:** свободное перетаскивание островка мышью в любую точку экрана и между дисплеями (`Alt+Shift+M`) с магнитной центровкой, автоскрытие в полноэкранных играх, ручное скрытие (`Alt+H`), живая 60 FPS экранная пипетка HEX-цветов (`Alt+Shift+C`), режим «Не спать» (`Caffeine`) и встроенное автообновление в 1 клик по ветке `release` публичного зеркала `studio-umbrella/umbrella-island-releases`.
 
 ## Скачать
 
@@ -32,7 +33,7 @@
 
 ## Автообновление
 
-В приложение жёстко вшит официальный канал релизов `studio-umbrella/umbrella-island-releases` (ветка `release`). При выходе новой версии в ветке `release` GitHub Actions автоматически собирает `Umbrella-Island-Portable.exe`, а запущенные копии предлагают обновиться в один клик во вкладке **«ПК»**.
+Исходный код репозитория `studio-umbrella/umbrella-island` закрыт (`private`), а в приложение жёстко вшит официальный публичный канал релизов `studio-umbrella/umbrella-island-releases` (ветка `release`). При выходе новой версии в ветке `release` GitHub Actions автоматически собирает `Umbrella-Island-Portable.exe`, публикует его в публичное зеркало `umbrella-island-releases`, а запущенные копии предлагают обновиться в один клик во вкладке **«ПК»**.
 
 ---
 
