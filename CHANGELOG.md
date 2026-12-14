@@ -13,6 +13,20 @@
 
 ---
 
+## [0.2.0] - 2026-12-14
+
+### Added
+- **Универсальный 6-уровневый движок заряда для всех устройств на любом ПК (`devices_hub.rs`):**
+  - Сканирование всех активных WinRT `BluetoothLEDevice`-сессий (включая Dual-Mode наушники и мыши с отдельным/случайным RPA BLE MAC-адресом) и активный опрос `GATT 0x180F → 0x2A19` для всех подключённых Bluetooth-устройств.
+  - Прямой read-only парсер HID-дескрипторов (`hid.dll`: `HidP_GetValueCaps` + `HidD_GetFeature` / `HidD_GetInputReport`) для стандартных страниц питания `Usage Page 0x06 (Battery Strength)`, `0x84` и `0x85 (RemainingCapacity)` на `2.4 GHz` и `USB` периферии.
+  - Индикатор заряда аккумулятора самого ноутбука (`GetSystemPowerStatus`) во вкладке **«Девайсы»** (скрыт на стационарных ПК без батареи).
+
+### Fixed
+- **Полная дедупликация физических устройств (`1 девайс = 1 карточка`):**
+  - Внедрён граф слияния по аппаратному `DEVPKEY_Device_ContainerId` и канонической сигнатуре модели: пары вроде `8BitDo Retro Keyboard` (`BT`) + `8BitDo Retro Keyboard Receiver` (`2.4 GHz`), Dual-Mode гарнитуры `Classic BT + BLE`, мыши на проводе зарядки `USB` + `2.4G`-донгл, а также активные `CoreAudio`-эндпоинты теперь склеиваются в одну карточку с комбинированным бейджем связи (`BT · 2.4G` / `USB · 2.4G`) и общим `%` заряда.
+
+---
+
 ## [0.1.1] - 2026-12-14
 
 ### Fixed
@@ -42,6 +56,7 @@
 - **Полка файлов (`Drop Shelf`), Таймер и Буфер обмена:** drag-and-drop полка файлов, мгновенные скриншоты области монитора (`Alt+Shift+P`), помодоро-таймер со вторым островком-каплей и история буфера обмена с закреплением и точечным удалением.
 - **Системный центр и автообновление (`ПК`):** телеметрия `CPU / RAM`, индикаторы приватности микрофона и камеры, автоскрытие в полноэкранных играх, ручное скрытие (`Alt+H`), экранная пипетка `HEX` (`Alt+Shift+C`), режим «Не спать» (`Caffeine`) и встроенный 1-click апдейтер через публичное зеркало релизов `studio-umbrella/umbrella-island-releases`.
 
-[Unreleased]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.1.0

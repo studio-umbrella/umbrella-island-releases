@@ -1,6 +1,6 @@
 {
-  "version": "0.1.1",
-  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v0.1.1/Umbrella-Island-Portable.exe",
-  "notes": "☂ Umbrella Island v0.1.1 — Исправлено отображение заряда батареи девайсов на разных ПК (прямой опрос BLE GATT 0x180F, обход родителей PnP и HID Battery IOCTL)",
-  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.1.1"
+  "version": "0.2.0",
+  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v0.2.0/Umbrella-Island-Portable.exe",
+  "notes": "☂ Umbrella Island v0.2.0 — Универсальный 6-уровневый сбор заряда для всех девайсов на любом ПК и полная дедупликация устройств (1 физический девайс = 1 карточка)",
+  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.2.0"
 }
