@@ -1,6 +1,6 @@
 {
-  "version": "0.2.1",
-  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v0.2.1/Umbrella-Island-Portable.exe",
-  "notes": "☂ Umbrella Island v0.2.1 — Виниловая пластинка, громкость именно плеера, буферная окантовка, чёткий zoom без мыла, скрытый скролл в Девайсах, авто-откреп AI Чата и анимация подгрузки трека",
-  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.2.1"
+  "version": "0.2.2",
+  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v0.2.2/Umbrella-Island-Portable.exe",
+  "notes": "☂ Umbrella Island v0.2.2 — Автозапуск с Windows (вкладка ПК и трей), исправление громкости плеера (S_FALSE в CoreAudio) и устойчивая буферизация при переключении трека",
+  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.2.2"
 }

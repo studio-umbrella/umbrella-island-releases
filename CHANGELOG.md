@@ -13,6 +13,17 @@
 
 ---
 
+## [0.2.2] - 2026-12-14
+
+### Added
+- **Автозапуск вместе с Windows:** добавлен переключатель **«Автозапуск»** во вкладке **«ПК»** и пункт **«Запускать вместе с Windows»** в системном трее (через `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, без прав администратора).
+
+### Fixed
+- **Реальная громкость именно плеера (`CoreAudio ISimpleAudioVolume`):** исправлена ошибка проверки `IsSystemSoundsSession() == S_OK` (ранее `S_FALSE` отбрасывал все пользовательские плееры), громкость теперь применяется ко всем аудио-сессиям активного медиа-приложения без фоллбэка на общую громкость Windows.
+- **Устранено схлопывание островка через 3 секунды при подгрузке трека:** подключён нативный статус буферизации GSMTC `Changing` (`isBuffering`), защитное окно переключения увеличено с `3.5 с` до `12 с`, добавлена автоматическая защита при переключении треков клавишами клавиатуры или внутри самого плеера.
+
+---
+
 ## [0.2.1] - 2026-12-14
 
 ### Fixed
@@ -69,7 +80,8 @@
 - **Полка файлов (`Drop Shelf`), Таймер и Буфер обмена:** drag-and-drop полка файлов, мгновенные скриншоты области монитора (`Alt+Shift+P`), помодоро-таймер со вторым островком-каплей и история буфера обмена с закреплением и точечным удалением.
 - **Системный центр и автообновление (`ПК`):** телеметрия `CPU / RAM`, индикаторы приватности микрофона и камеры, автоскрытие в полноэкранных играх, ручное скрытие (`Alt+H`), экранная пипетка `HEX` (`Alt+Shift+C`), режим «Не спать» (`Caffeine`) и встроенный 1-click апдейтер через публичное зеркало релизов `studio-umbrella/umbrella-island-releases`.
 
-[Unreleased]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.0...v0.1.1

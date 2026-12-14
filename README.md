@@ -1,6 +1,6 @@
 <!-- umbrella-apple-hero -->
 <div align="center">
-  <img src="./.github/assets/hero.svg" alt="umbrella-island" width="100%" />
+  <img src="./.github/assets/card.jpg" alt="umbrella-island" width="100%" />
 </div>
 
 <br />
@@ -13,7 +13,7 @@
 | | |
 |---|---|
 | **Зона** | Лаборатория |
-| **Статус** | 🟢 Релиз `v0.2.1` · [CHANGELOG.md](./CHANGELOG.md) |
+| **Статус** | 🟢 Релиз `v0.2.2` · [CHANGELOG.md](./CHANGELOG.md) |
 | **Релизы** | [github.com/studio-umbrella/umbrella-island-releases](https://github.com/studio-umbrella/umbrella-island-releases/releases/latest) |
 | **Стек** | Tauri v2 · Rust (Win32 / GSMTC / CoreAudio / WASAPI) · React 19 + TypeScript · Framer Motion |
 | **Обновления** | встроенный 1-click апдейтер через публичное зеркало `umbrella-island-releases` (`release`) |
