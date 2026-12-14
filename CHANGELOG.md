@@ -13,6 +13,16 @@
 
 ---
 
+## [0.1.1] - 2026-12-14
+
+### Fixed
+- **Чтение заряда аккумулятора девайсов на разных ПК (Windows 10 / 11 и сторонние BT-стеки):**
+  - Добавлен прямой активный опрос **BLE GATT Battery Service (`0x180F` → `0x2A19` Battery Level)** через WinRT `BluetoothLEDevice` с кэшированием (`60 с`), благодаря чему клавиатуры, мыши и гарнитуры отдают точный `%` заряда даже на тех ПК, где драйвер Bluetooth не заполняет реестровое свойство `DEVPKEY_Bluetooth_Battery`.
+  - Добавлен обход родительских узлов дерева устройств `CM_Get_Parent` (`cfgmgr32.dll`), привязывающий заряд дочерних `BTHHFENUM`, `BTHLEDEVICE` и `HID`-коллекций к родительскому `Bluetooth` MAC или `USB` `VID:PID`.
+  - Подключено чтение системной шины батарей Windows `GUID_DEVINTERFACE_BATTERY` (`IOCTL_BATTERY_QUERY_STATUS`) со статусом зарядки для периферии с `HID Power Device`, а также поддержка всех целочисленных типов `DEVPROP_TYPE_*` и поясняющий тултип для `2.4 GHz` USB-ресиверов без открытой HID-телеметрии заряда.
+
+---
+
 ## [0.1.0] - 2026-12-13
 
 Первый базовый релиз **Umbrella Island** по стандарту Semantic Versioning.
@@ -32,5 +42,6 @@
 - **Полка файлов (`Drop Shelf`), Таймер и Буфер обмена:** drag-and-drop полка файлов, мгновенные скриншоты области монитора (`Alt+Shift+P`), помодоро-таймер со вторым островком-каплей и история буфера обмена с закреплением и точечным удалением.
 - **Системный центр и автообновление (`ПК`):** телеметрия `CPU / RAM`, индикаторы приватности микрофона и камеры, автоскрытие в полноэкранных играх, ручное скрытие (`Alt+H`), экранная пипетка `HEX` (`Alt+Shift+C`), режим «Не спать» (`Caffeine`) и встроенный 1-click апдейтер через публичное зеркало релизов `studio-umbrella/umbrella-island-releases`.
 
-[Unreleased]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.1.0

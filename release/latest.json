@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v0.1.0/Umbrella-Island-Portable.exe",
-  "notes": "☂ Umbrella Island v0.1.0 — Вкладка «Девайсы» (Bluetooth, 2.4 GHz, Wi-Fi/LAN/VPN и заряд батареи), перетаскивание между дисплеями и переход на SemVer",
-  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.1.0"
+  "version": "0.1.1",
+  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v0.1.1/Umbrella-Island-Portable.exe",
+  "notes": "☂ Umbrella Island v0.1.1 — Исправлено отображение заряда батареи девайсов на разных ПК (прямой опрос BLE GATT 0x180F, обход родителей PnP и HID Battery IOCTL)",
+  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.1.1"
 }
