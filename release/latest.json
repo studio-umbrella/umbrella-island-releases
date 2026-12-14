@@ -1,6 +1,6 @@
 {
-  "version": "0.2.2",
-  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v0.2.2/Umbrella-Island-Portable.exe",
-  "notes": "☂ Umbrella Island v0.2.2 — Автозапуск с Windows (вкладка ПК и трей), исправление громкости плеера (S_FALSE в CoreAudio) и устойчивая буферизация при переключении трека",
-  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.2.2"
+  "version": "0.2.3",
+  "downloadUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/download/v0.2.3/Umbrella-Island-Portable.exe",
+  "notes": "☂ Umbrella Island v0.2.3 — Авто-фоллбэк моделей Gemini API (404 fix), понятная подсказка для Antigravity SDK и устранение пропадания трека в веб-плеерах (eu.spidemusic.com)",
+  "htmlUrl": "https://github.com/studio-umbrella/umbrella-island-releases/releases/tag/v0.2.3"
 }

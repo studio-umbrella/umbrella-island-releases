@@ -13,6 +13,15 @@
 
 ---
 
+## [0.2.3] - 2026-12-14
+
+### Fixed
+- **Веб-плееры и «Ожидание музыки» (`eu.spidemusic.com` и др.):** убран преждевременный сброс таймера подгрузки от старого трека (`|| m.isPlaying`), добавлено `10 с` окно удержания карточки при кратковременном `media = null` от браузера во время смены трека.
+- **Google Gemini API (`HTTP 404` для новых ключей):** модель по умолчанию обновлена на `gemini-2.5-flash-lite` + добавлен автоматический каскад фоллбэка (`gemini-2.5-flash-lite` → `gemini-2.0-flash` → `gemini-3-flash-preview` → `gemini-2.5-flash`) при ответе `404`.
+- **Antigravity SDK (Windows Store Python stub):** вместо системной ошибки `Python was not found` показывается понятная подсказка на русском об установке Python 3 или переключении на Gemini / DeepSeek (работают напрямую по API без Python).
+
+---
+
 ## [0.2.2] - 2026-12-14
 
 ### Added
@@ -80,7 +89,8 @@
 - **Полка файлов (`Drop Shelf`), Таймер и Буфер обмена:** drag-and-drop полка файлов, мгновенные скриншоты области монитора (`Alt+Shift+P`), помодоро-таймер со вторым островком-каплей и история буфера обмена с закреплением и точечным удалением.
 - **Системный центр и автообновление (`ПК`):** телеметрия `CPU / RAM`, индикаторы приватности микрофона и камеры, автоскрытие в полноэкранных играх, ручное скрытие (`Alt+H`), экранная пипетка `HEX` (`Alt+Shift+C`), режим «Не спать» (`Caffeine`) и встроенный 1-click апдейтер через публичное зеркало релизов `studio-umbrella/umbrella-island-releases`.
 
-[Unreleased]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.3...HEAD
+[0.2.3]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/studio-umbrella/umbrella-island-releases/compare/v0.1.1...v0.2.0
